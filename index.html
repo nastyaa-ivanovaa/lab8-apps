@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps - Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="logo">
+                    <img src="img/logo.png" class="logo-hover">
+                </div>
+                <h1 class="animate__animated animate__heartBeat animate__infinite">Мы Вам поможем,<br>даже если Вы этого не<br>хотите!</h1>
+                <p>Наша компания сама создаст для Вас дизайн,<br>нарисует картинки и напишет код. Вам останется<br>только оплатить счета!</p>
+                <button class="btn-primary">Готов заказать...</button>
+            </div>
+            <div class="hero-image animate__animated animate__zoomIn">
+                <img src="img/header-img.png" id="phoneImage">
+            </div>
+        </div>
+    </header>
+
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title" id="featuresTitle">Что Вам необходимо?</h2>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img src="img/f3.png" class="spin-anim">
+                    <h3>Что-то важное!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+                
+                <div class="feature-item bg-pulse">
+                    <img src="img/f4.png">
+                    <h3>А может быть это?</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+                
+                <div class="feature-item">
+                    <img src="img/f5.png" alt="Флажок">
+                    <h3>Возможно, и это тоже!!!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="container form-container">
+            <h2>Форма заказа обратного звонка</h2>
+            
+            <form action="#" class="callback-form" id="callbackForm">
+                <input 
+                    type="text" 
+                    name="name" 
+                    id="callbackName"
+                    placeholder="Ваше имя (не 'admin123')" 
+                    required 
+                    minlength="2" 
+                    maxlength="40"
+                >
+                <input 
+                    type="email" 
+                    name="email" 
+                    id="callbackEmail"
+                    placeholder="E-mail (рабочий, не info@mail.ru)" 
+                    required
+                >
+                <input 
+                    type="tel" 
+                    name="phone" 
+                    id="callbackPhone"
+                    placeholder="Телефон (мы не спим, честно!)" 
+                    required 
+                    pattern="\+?[0-9\s\-\(\)]{10,18}" 
+                    title="Введите корректный номер телефона (от 10 до 18 символов)"
+                >
+                <textarea 
+                    name="message" 
+                    id="callbackMessage"
+                    placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?" 
+                    rows="4" 
+                    required 
+                    minlength="10" 
+                    maxlength="300"
+                ></textarea>
+                <button type="submit" class="btn-submit">Спасите мой бизнес!</button>
+            </form>
+            <div class="form-result" id="callbackResult"></div>
+        </div>
+    </section>
+
+    <section class="form-section second-form-section">
+        <div class="container form-container">
+            <h2>Подписка на новости и скидки</h2>
+
+            <form action="#" class="subscribe-form" id="subscribeForm" novalidate>
+                <div class="field-group">
+                    <input type="text" name="subName" id="subName" placeholder="Ваше имя">
+                    <small class="error-message" id="subNameError"></small>
+                </div>
+
+                <div class="field-group">
+                    <input type="email" name="subEmail" id="subEmail" placeholder="E-mail (например, user@mail.ru)">
+                    <small class="error-message" id="subEmailError"></small>
+                </div>
+
+                <div class="field-group">
+                    <select name="subTopic" id="subTopic">
+                        <option value="">Выберите тему рассылки...</option>
+                        <option value="Акции и скидки">Акции и скидки</option>
+                        <option value="Полезные статьи">Полезные статьи</option>
+                        <option value="Все новости">Все новости</option>
+                    </select>
+                    <small class="error-message" id="subTopicError"></small>
+                </div>
+
+                <button type="submit" class="btn-submit">Подписаться</button>
+            </form>
+            <div class="form-result" id="subscribeResult"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© Все на этом сайте защищено</p>
+            <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
